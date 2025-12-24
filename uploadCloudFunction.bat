@@ -1,0 +1,1 @@
+"C:\Program Files (x86)\Tencent\wechatdevtools\cli.bat" cloud functions deploy --e cloud1-0gtft4d3f0ef5b23 --n quickstartFunctions --r --project "C:\Users\Administrator\Desktop\demm" --report_first --report
